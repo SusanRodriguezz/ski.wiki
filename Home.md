@@ -1,0 +1,2 @@
+Welcome to the ski wiki!
+In revenge and in love, woman is more barbarous than man
